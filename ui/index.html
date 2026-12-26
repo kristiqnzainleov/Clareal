@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Clareal</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body class="fresh">
+<header><strong><svg class="owl" viewBox="5 4 54 56" aria-hidden="true"><path fill="#fff" d="M32 5C48 5 58 15 58 30C58 46 46 57 32 59C18 57 6 46 6 30C6 15 16 5 32 5Z"/><path fill="none" stroke="#000" stroke-width="2.8" stroke-linejoin="round" d="M32 18.8C27.2 12.2 12.2 13.4 12.2 27.8C12.2 38.6 22.4 45.8 32 50C41.6 45.8 51.8 38.6 51.8 27.8C51.8 13.4 36.8 12.2 32 18.8Z"/><g fill="#000"><path d="M32 32L34.8 38 32 43.5 29.2 38Z"/></g><g class="eyes"><g fill="#000"><circle cx="23" cy="28.5" r="5.8"/><circle cx="41" cy="28.5" r="5.8"/></g><g fill="#fff"><circle cx="24.8" cy="26.6" r="1.8"/><circle cx="42.8" cy="26.6" r="1.8"/></g></g></svg>Clareal</strong></header>
+<main id="scroll"><div id="log" class="col" aria-live="polite"></div></main>
+<section class="dock">
+  <div class="col">
+    <div id="hello">
+      <h1 id="hi">Which code should we look at?</h1>
+      <p id="hisub">Attach a file or a screenshot, paste some code, or just ask.</p>
+    </div>
+    <form id="box">
+      <div id="tray" hidden></div>
+      <label id="pair" hidden><input type="checkbox" id="compare"> Compare them: the first is “before”, the second is “after”</label>
+      <textarea id="msg" rows="1" maxlength="8000" placeholder="Ask anything about your code" aria-label="Message"></textarea>
+      <div class="tools">
+        <button type="button" class="round" id="attach" aria-label="Attach a file or a picture" title="Attach a file or a picture"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button>
+        <input type="file" id="picker" multiple hidden>
+        <select id="level" aria-label="Who the explanation is for"><option value="never">Never programmed</option><option value="beginner" selected>Beginner</option><option value="advanced">Advanced</option><option value="expert">Expert</option></select>
+        <select id="lang" aria-label="Language of the explanations"><option value="en" selected>English</option><option value="bg">Български</option></select>
+        <button class="round send" id="send" aria-label="Send" title="Send"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="go" d="M10 16V4M5 9l5-5 5 5"/><path class="stop" d="M6 6h8v8H6z"/></svg></button>
+      </div>
+    </form>
+    <p id="note" role="status"></p>
+    <div id="starts"><button type="button" id="demo">Explain sample code</button><button type="button" data-ask="What is an API?">What is an API?</button><button type="button" data-ask="What can you do?">What can you do?</button></div>
+    <p class="care">Clareal can make mistakes. Check what matters against the code.</p>
+  </div>
+</section>
+<dialog id="zoom" aria-labelledby="zoomtitle"><div class="pane">
+  <div class="bar"><b id="zoomfile"></b><span id="zoomwhere"></span><button type="button" class="round" id="zoomclose" aria-label="Close" title="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button></div>
+  <div id="zoomcode" class="lit"></div>
+  <div id="zoomscroll" tabindex="0"><h2 id="zoomtitle"></h2><div id="zoombody" class="ai" aria-live="polite"></div></div>
+</div></dialog>
+<script src="app.js"></script>
+</body>
+</html>
