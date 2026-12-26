@@ -10,7 +10,7 @@ Paste a snippet, attach a source file or share a screenshot. You can also attach
 
 ## Try a lesson
 
-Select **Explain sample code** to open a six-line [checkout function](examples/checkout.ts). Start with this question: **When does the shop save an order?**
+Select **Explain sample code** to open a short TypeScript [checkout function](examples/checkout.ts). Start with this question: **When does the shop save an order?**
 
 ```ts
 if (payment.status !== "ok") throw new PaymentError(payment.reason);
